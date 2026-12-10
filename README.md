@@ -2,6 +2,8 @@
 
 Is your SD card fast enough for the [WiiRevs](https://wiirevs.com) games that read the card while they play? This Homebrew Channel app tests it and tells you.
 
+![Seven cards tested, with each one's verdict](images/sdcard-results.png)
+
 ## Download
 
 Get `sdcheck.zip` from [Releases](../../releases/latest).
@@ -45,6 +47,10 @@ Each kind of reading gets OK, Borderline or Too slow:
 Games not listed here read little from the card while you play.
 
 Borderline means the game works, with the odd pause or stutter. Too slow means a faster card is worth getting.
+
+| OK | Borderline | Too slow |
+|---|---|---|
+| ![A card that's good for every game](images/sdcard-good.png) | ![A card that's borderline for ROM pages](images/sdcard-borderline.png) | ![A card that's too slow for ROM pages](images/sdcard-too-slow.png) |
 
 ## Tips
 
