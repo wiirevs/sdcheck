@@ -55,7 +55,7 @@ Borderline means the game works, with the odd pause or stutter. Too slow means a
 ## Tips
 
 - On a Wii, good cards all reach about 9 MB/s and about 9 ms per random 64 KB read. That's the Wii's limit, so a faster card won't do better.
-- Cluster size matters. A 1 GB card went from Borderline to OK when it was formatted with 32 KB clusters instead of 4 KB: its random reads became 40% faster and its writes almost three times as fast. [SD Card Formatter](https://www.sdcard.org/downloads/formatter/) or `diskutil` can format a card as FAT32 with 32 KB clusters. Copy its files off first.
+- Cluster size matters. A 1 GB card went from Borderline to OK when it was formatted with 32 KB clusters instead of 4 KB: its random reads became 40% faster and its writes almost three times as fast. Format the card as FAT32 with 32 KB clusters (sometimes called the allocation unit size), with a tool that lets you choose the cluster size: SD Card Formatter and macOS's Disk Utility don't. Copy its files off first.
 
 ## Feedback
 
