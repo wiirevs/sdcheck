@@ -56,7 +56,7 @@ Borderline means the game works, with the odd pause or stutter. Too slow means a
 
 | OK | Borderline | Too slow |
 |---|---|---|
-| <img src="images/sdcard-good.png" width="260" alt="A card that's good for every game"> | <img src="images/sdcard-borderline.png" width="260" alt="A card that's borderline for ROM pages"> | <img src="images/sdcard-too-slow.png" width="260" alt="A card that's too slow for ROM pages"> |
+| <img src="images/sdcard-good.png" width="250" alt="A card that's good for every game"> | <img src="images/sdcard-borderline.png" width="250" alt="A card that's borderline for ROM pages"> | <img src="images/sdcard-too-slow.png" width="250" alt="A card that's too slow for ROM pages"> |
 
 ## Tips
 
